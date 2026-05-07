@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+pynvml
+psutil
+huggingface_hub
+numpy
+requests

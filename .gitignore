@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+*.db
+
+# Models & Large Data
+*.gguf
+llama.cpp/
+test_data.txt
+
+# Streamlit
+.streamlit/
